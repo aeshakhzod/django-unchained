@@ -33,7 +33,7 @@
     #:timezone "Asia/Tashkent")
 
    (feature-kernel
-    #:kernel linux
+    #:kernel linux-lts
     #:initrd microcode-initrd
     #:firmware (list
                 sof-firmware

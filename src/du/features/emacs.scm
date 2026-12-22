@@ -70,6 +70,8 @@
                               (setq-default display-fill-column-indicator-column 80)
                               (add-hook 'prog-mode-hook 'display-fill-column-indicator-mode))
 
+        (winner-mode 1)
+
         (setq copyright-names-regexp
               (format "%s <%s>" user-full-name user-mail-address))
         (add-hook 'after-save-hook (lambda () (copyright-update nil nil))))

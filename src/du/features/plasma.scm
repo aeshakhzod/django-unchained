@@ -11,21 +11,16 @@
 (define-public (feature-plasma)
   (define (plasma-system-services config)
     (list
-     (service
-      plasma-desktop-service-type
-      (plasma-desktop-configuration))
+     (service plasma-desktop-service-type)
 
      (service
       sddm-service-type
-      (sddm-configuration))
+      (sddm-configuration
+       (theme "breeze")))
 
-     (service
-      kwallet-service-type
-      (kwallet-configuration))
+     (service kwallet-service-type)
 
-     (service
-        power-profiles-daemon-service-type
-        (power-profiles-daemon-configuration))))
+     (service power-profiles-daemon-service-type)))
 
   (define (plasma-home-services config)
     (list

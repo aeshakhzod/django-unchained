@@ -16,7 +16,7 @@
     (url "https://gitlab.com/nonguix/nonguix")
     (branch "master")
     (commit
-     "653504e6551198c9b2b998c143d7cf2675b22547")
+     "c241d19ff840dc75556f722b231760d119b6adea")
     (introduction
      (make-channel-introduction
       "897c1a470da759236cc11798f4e0a5f7d4d59fbc"
@@ -27,12 +27,23 @@
     (url "https://git.sr.ht/~abcdw/rde")
     (branch "master")
     (commit
-     "91163744b7bf75f7b3cc9b3b65de49959717799")
+     "9300ace7add0bf6d83f5aab651eed474b6be8bbd")
     (introduction
      (make-channel-introduction
-      "257cebd587b66e4d865b3537a9a88cccd7107c95"
+      "9300ace7add0bf6d83f5aab651eed474b6be8bbd"
       (openpgp-fingerprint
        "2841 9AC6 5038 7440 C7E9  2FFA 2208 D209 58C1 DEB0"))))
+   ;; (channel
+   ;;  (name 'nonrde)
+   ;;  (url "https://github.com/abcdw/nonrde")
+   ;;  (branch "main")
+   ;;  (commit
+   ;;   "f6293a97ef136e516d9de9e036501fba402a7cca")
+   ;;  (introduction
+   ;;   (make-channel-introduction
+   ;;    "5e72307b1e2b6a18008666aef9173d0645866fa6"
+   ;;    (openpgp-fingerprint
+   ;;     "2841 9AC6 5038 7440 C7E9  2FFA 2208 D209 58C1 DEB0"))))
    rde:core-channels))
 
 core-channels

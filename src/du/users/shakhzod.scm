@@ -43,12 +43,17 @@
     ;;  )
     (strings->packages
      ;; "nyxt"
-     "dbus"
+     "dbus" "xdg-utils" "google-chrome-stable" "libreoffice"
      "recutils" "binutils" "make" "gdb"
      "ripgrep"
      "keepassxc"
-     "vim")
+     "vim"
+     "xournalpp")
     (list
+     (@ (nongnu packages video) intel-media-driver/nonfree)
+     (@ (gnu packages librewolf) librewolf)
+     (@ (nongnu packages messaging) element-desktop)
+     (@ (nongnu packages editors) vscodium)
      ;; (@ (du packages aerothemeplasma) aeroshell-components)
        ))))
 
@@ -111,6 +116,7 @@
     ((@ (du features kanata) feature-kanata))
     ((@ (du features networking) feature-networking-nonrde))
     ((@ (du features emacs) feature-personal-emacs-config))
+    ((@ (du features nonguix) feature-nonguix-substitutes))
     (feature-git)
     (feature-guile)
     ;; (feature-home-shepherd)
